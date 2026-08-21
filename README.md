@@ -103,8 +103,12 @@ Median Absolute Error (MedAE) is also considered because exceptional years can h
 The experiments indicate that tree-based models can outperform simple forecasting baselines, although the improvement depends on the forecasting setup.
 
 Among the evaluated models, Random Forest performs best overall, outperforming XGBoost, Decision Trees and OLS in the final experiments.
+<img width="2092" height="450" alt="final comp" src="https://github.com/user-attachments/assets/9b844eb8-97c9-47ec-a9e6-4490e59e3276" />
 
-The best-performing sophisticated forecasting setup achieves approximately 32% lower MAE than the strongest baseline, demonstrating that additional economic, demographic and energy-related features can provide useful predictive information. The final MAE score is `1.4%`.
+The best-performing sophisticated forecasting setup achieves approximately `32%` lower MAE than the strongest baseline, demonstrating that additional economic, demographic and energy-related features can provide useful predictive information. The final MAE score is `1.4%`.
+<img width="2092" height="450" alt="random forest mae" src="https://github.com/user-attachments/assets/b1a7c28f-03d0-4046-bf8e-13edf8635c81" />
+
+
 
 The results also suggest that:
 
@@ -112,10 +116,15 @@ The results also suggest that:
 - Random Forest provides the strongest performance among the tested models.
 - Models perform differently when trained on a single country versus all countries simultaneously, highlighting the challenge of learning patterns that generalize across countries with very different economic and energy systems.
 - Expanding-window evaluation provides a more realistic assessment of forecasting performance, although it does not necessarily improve the resulting error compared with a fixed training/test setup.
+  <img width="1002" height="450" alt="expanding window" src="https://github.com/user-attachments/assets/875c7bd4-10e7-499c-88c4-45786da75113" />
+
+
 - Extreme events and unexpected changes can have a substantial effect on forecasting errors, which is reflected in the difference between mean and median absolute errors.
 
 Overall, the results demonstrate that machine learning can provide useful estimates of future CO₂ emissions changes, but generalizing across countries and predicting unexpected changes remain significant challenges.
 
+## Insights
+TODO
 
 ## Running the Project
 
@@ -126,6 +135,7 @@ conda env create -f environment.yml
 ```
 
 and activate the environment:
+
 ```bash
 conda activate GlobalEmissionsForecast
-``
+

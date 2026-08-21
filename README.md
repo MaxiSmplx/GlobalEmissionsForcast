@@ -5,6 +5,8 @@ A machine learning project investigating whether historical emissions, economic,
 This project explores a classic time-series forecasting problem at a country/year granularity. The objective is to train machine learning models on historical data and forecast the percentage change in CO₂ emissions for years that were not observed during training.
 
 The underlying data is sourced from [Our World in Data](https://ourworldindata.org/).
+<img width="2092" height="450" alt="data" src="https://github.com/user-attachments/assets/e685208e-716f-4cda-92eb-2b2c1beea819" />
+
 
 For example, a model could be trained on data from 1960–1999 containing information such as GDP, population and energy consumption, and then be used to forecast CO₂ emissions changes for subsequent unseen years.
 

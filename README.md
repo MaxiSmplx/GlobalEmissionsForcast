@@ -125,8 +125,21 @@ The results also suggest that:
 
 Overall, the results demonstrate that machine learning can provide useful estimates of future CO₂ emissions changes, but generalizing across countries and predicting unexpected changes remain significant challenges.
 
-## Insights
-TODO
+## Key Insights
+
+- Enriching the dataset with additional economic, demographic and energy-related information generally leads to better generalization. Compared with using only historical CO₂ emissions changes, the feature-rich models are better able to capture factors that influence emissions.
+
+- As with many forecasting problems, accurate predictions are difficult without information about the current state of the system. CO₂ emissions are influenced by many external factors that are either difficult to measure or unavailable in the dataset. Consequently, the models should be interpreted as estimates rather than precise forecasts.
+
+- Nevertheless, the error plots and comparison with the baseline indicate that the tree-based models are able to learn meaningful patterns from the available data. In particular, Random Forest consistently improves upon the zero-growth baseline, suggesting that the models capture information beyond simply predicting a value close to zero.
+
+- Surprisingly, Random Forest performs better than XGBoost in these experiments. One possible explanation is the relatively limited number of observations available for each country. Random Forest's averaging across many independently trained trees can make it more robust in a small-data setting, whereas XGBoost's sequential boosting process can be more susceptible to fitting noise when the dataset is limited.
+
+- The zero-growth baseline is surprisingly strong. Since annual CO₂ emissions changes frequently fluctuate around zero, simply predicting no change provides a difficult benchmark to outperform. The relatively modest improvement achieved by the machine learning models highlights how challenging the forecasting problem is.
+
+- The models struggle most with sudden and unexpected changes. Historical features can describe established trends, but they provide limited information about events that were themselves difficult to predict. This represents an inherent limitation of purely historical forecasting.
+
+- Overall, the results suggest that machine learning can extract useful predictive patterns from historical emissions, economic and energy data, but the improvement over simple baselines remains relatively modest. The main challenge is not necessarily learning historical relationships, but generalizing those relationships to future conditions that may differ substantially from the past.
 
 ## Running the Project
 
